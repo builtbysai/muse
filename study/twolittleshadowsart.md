@@ -68,9 +68,18 @@ independently corroborated by the completed file. [C45697]
 - **A tag collision between the two leg-2 runs.** Leg 3 cites the
 prior-audit leg-2 file (p-numbers, tags C45480-C45562); the current
 leg-2 file re-did the work with f-numbers and tags C45501-C45550, and
-26 tags collide -- same number, different meaning. Pixel facts in
+30 tags collide -- same number, different meaning: C45501-C45504 are
+method claims in the current file and work observations in the
+prior-audit file, and C45505-C45530 likewise point at different works.
+Pixel facts in
 this study are cited with current-leg-2 tags; leg 3's citations
 resolve against the preserved prior-audit file. [C45698]
+
+- **Correction (2026-11-30, post-push): the first push said 26 tags
+collide.** The 26 counts only C45505-C45530; it misses the four method
+claims C45501-C45504. True count 30, verified tag by tag against the
+preserved prior-audit file and the f-number file's claim index (zero of
+the 30 agree). [C45698]
 - **A grid does occur -- once, as a watercolour ground.** The
 "never occurs" lists in both leg-2 runs say "a grid". f21 is a
 watercolour block grid, a ground, not a line system. Correct to: no
